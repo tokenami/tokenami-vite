@@ -1,7 +1,12 @@
-import designSystemConfig from '@tokenami/ds';
-import { createConfig } from '@tokenami/css';
+import dsConfig, { aliases as dsAliases } from '@tokenami/ds';
+import { createConfig, type Aliases } from '@tokenami/css';
 
-export default createConfig({
-  ...designSystemConfig,
-  include: ['./src/**/*.{ts,tsx}'],
-});
+export const aliases = { ...dsAliases } satisfies Aliases;
+
+export default function config() {
+  return createConfig({
+    ...dsConfig(),
+    include: ['./src/**/*.{ts,tsx}'],
+    aliases,
+  });
+}

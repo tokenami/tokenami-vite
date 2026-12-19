@@ -18,9 +18,9 @@ type ContainerProps = TokenamiStyle<React.ComponentProps<'div'>>;
 
 const Container: React.FC<ContainerProps> = ({ children, ...props }) => {
   const [theme, setTheme] = React.useState('light');
-  const [cn, css] = container();
+  const [className, style] = container(props);
   return (
-    <div {...props} data-theme={theme} className={cn(props.className)} style={css(props.style)}>
+    <div {...props} data-theme={theme} className={className} style={style}>
       <Button onClick={() => setTheme((theme) => (theme === 'light' ? 'dark' : 'light'))}>
         toggle theme
       </Button>
@@ -53,14 +53,14 @@ interface ButtonProps extends TokenamiStyle<ButtonElementProps>, Variants<typeof
 
 const Button = React.forwardRef<ButtonElement, ButtonProps>((props, forwardedRef) => {
   const { disabled = false, ...buttonProps } = props;
-  const [cn, css] = button({ disabled });
+  const [className, style] = button({ disabled }, buttonProps);
   return (
     <button
       {...buttonProps}
       ref={forwardedRef}
       disabled={disabled}
-      className={cn(props.className)}
-      style={css(props.style)}
+      className={className}
+      style={style}
     />
   );
 });
