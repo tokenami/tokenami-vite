@@ -11,13 +11,13 @@
     "typecheck": "tokenami check; tsc --noEmit"
   },
   "dependencies": {
-    "@tokenami/css": "0.0.107",
-    "@tokenami/ds": "0.0.107",
+    "@tokenami/css": "0.0.109",
+    "@tokenami/ds": "0.0.109",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
   "devDependencies": {
-    "@tokenami/unplugin": "0.0.107",
+    "@tokenami/unplugin": "0.0.109",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@typescript-eslint/eslint-plugin": "^8.61.1",
@@ -27,7 +27,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.3",
     "prettier": "^3.8.4",
-    "tokenami": "0.0.107",
+    "tokenami": "0.0.109",
     "typescript": "^6.0.3",
     "vite": "^8.0.16"
   },
